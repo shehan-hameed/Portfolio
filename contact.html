@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Shehan</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-logo">S<span class="accent">.</span></div>
+    <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <div class="container">
+      <p class="hero-eyebrow">Say Hello</p>
+      <h1 class="page-title">Contact<span class="accent">.</span></h1>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section">
+    <div class="container contact-container">
+
+      <div class="contact-info">
+        <h2>Let's <span class="accent">connect</span></h2>
+        <p>Have a question, a project idea, or just want to say hi? Fill in the form and I'll get back to you.</p>
+        <ul class="contact-details">
+          <li><span class="contact-icon">&#128205;</span> Colombo, Sri Lanka</li>
+          <li><span class="contact-icon">&#127979;</span> IN1601 Multimedia Technologies</li>
+        </ul>
+      </div>
+
+      <div class="contact-form-wrap">
+        <!-- Success message (hidden by default) -->
+        <div id="success-msg" class="success-message" style="display:none;">
+          <span class="success-icon">&#10003;</span>
+          <h3>Message Sent!</h3>
+          <p>Thanks for reaching out. I'll get back to you soon.</p>
+          <button class="btn-outline" onclick="resetForm()">Send Another</button>
+        </div>
+
+        <form id="contact-form" novalidate>
+
+          <div class="form-group">
+            <label for="name">Full Name <span class="required">*</span></label>
+            <input type="text" id="name" name="name" placeholder="Your full name" />
+            <span class="error-msg" id="name-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address <span class="required">*</span></label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" />
+            <span class="error-msg" id="email-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject <span class="required">*</span></label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+            <span class="error-msg" id="subject-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message <span class="required">*</span></label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here…"></textarea>
+            <span class="error-msg" id="message-error"></span>
+          </div>
+
+          <button type="submit" class="btn-primary submit-btn">Send Message &#10148;</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2026 Shehan. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

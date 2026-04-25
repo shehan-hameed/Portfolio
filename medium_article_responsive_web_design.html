@@ -1,0 +1,100 @@
+
+<div style="max-width: 680px; margin: 0 auto; padding: 2rem 1rem; font-family: var(--font-serif);">
+
+  <div style="margin-bottom: 2rem;">
+    <span style="font-size: 13px; font-weight: 500; color: var(--color-text-secondary); letter-spacing: 0.08em; text-transform: uppercase; font-family: var(--font-sans);">Medium Article Draft</span>
+  </div>
+
+  <h1 style="font-size: 2rem; font-weight: 500; line-height: 1.3; color: var(--color-text-primary); margin: 0 0 0.75rem;">Responsive Web Design: Building Websites That Work Everywhere</h1>
+
+  <p style="font-size: 15px; color: var(--color-text-secondary); margin: 0 0 2rem; font-family: var(--font-sans);">By Shehan Hameed &nbsp;·&nbsp; ~6 min read</p>
+
+  <hr style="border: none; border-top: 0.5px solid var(--color-border-tertiary); margin-bottom: 2rem;">
+
+  <p style="font-size: 17px; line-height: 1.8; color: var(--color-text-primary); margin: 0 0 1.5rem;">Imagine visiting a website on your phone and having to pinch, zoom, and scroll sideways just to read a single sentence. Frustrating, right? That experience is exactly what <strong style="font-weight: 500;">Responsive Web Design (RWD)</strong> was created to eliminate.</p>
+
+  <p style="font-size: 17px; line-height: 1.8; color: var(--color-text-primary); margin: 0 0 1.5rem;">In today's world, people browse the internet on everything from a 4-inch smartphone to a 27-inch desktop monitor. A website that looks great on one device but breaks on another is not just inconvenient — it can drive users away for good. Responsive Web Design is the approach that solves this problem, and in this article, I'll explain what it is, how it works, and why every web developer needs to understand it.</p>
+
+  <h2 style="font-size: 1.4rem; font-weight: 500; color: var(--color-text-primary); margin: 2rem 0 1rem;">What is Responsive Web Design?</h2>
+
+  <p style="font-size: 17px; line-height: 1.8; color: var(--color-text-primary); margin: 0 0 1.5rem;">Responsive Web Design is a web development approach that makes a website automatically adjust its layout and content to fit any screen size. The term was first coined by web designer <strong style="font-weight: 500;">Ethan Marcotte</strong> in a 2010 article on A List Apart. His idea was simple but revolutionary: instead of building separate websites for desktop and mobile, you build one website that responds to the user's environment.</p>
+
+  <p style="font-size: 17px; line-height: 1.8; color: var(--color-text-primary); margin: 0 0 1.5rem;">Think of it like water. Water doesn't have a fixed shape — it adapts to whatever container it's placed in. A responsive website works the same way: it flows and reshapes itself based on the screen it's displayed on.</p>
+
+  <h2 style="font-size: 1.4rem; font-weight: 500; color: var(--color-text-primary); margin: 2rem 0 1rem;">The three pillars of Responsive Web Design</h2>
+
+  <p style="font-size: 17px; line-height: 1.8; color: var(--color-text-primary); margin: 0 0 1rem;">RWD is built on three core technical concepts:</p>
+
+  <div style="border-left: 3px solid var(--color-border-secondary); padding-left: 1.25rem; margin: 0 0 1.5rem;">
+    <p style="font-size: 16px; font-weight: 500; color: var(--color-text-primary); margin: 0 0 0.4rem;">1. Fluid grids</p>
+    <p style="font-size: 16px; line-height: 1.7; color: var(--color-text-secondary); margin: 0;">Instead of fixed pixel widths, fluid grids use percentages. So instead of a column being exactly 600px wide, it might be 60% of the screen — meaning it adjusts automatically on every device.</p>
+  </div>
+
+  <div style="border-left: 3px solid var(--color-border-secondary); padding-left: 1.25rem; margin: 0 0 1.5rem;">
+    <p style="font-size: 16px; font-weight: 500; color: var(--color-text-primary); margin: 0 0 0.4rem;">2. Flexible images</p>
+    <p style="font-size: 16px; line-height: 1.7; color: var(--color-text-secondary); margin: 0;">Images that use <code style="font-family: var(--font-mono); font-size: 14px; background: var(--color-background-secondary); padding: 2px 5px; border-radius: 4px;">max-width: 100%</code> in CSS will never overflow their container. They scale down on small screens and display at full size when there's room.</p>
+  </div>
+
+  <div style="border-left: 3px solid var(--color-border-secondary); padding-left: 1.25rem; margin: 0 0 1.5rem;">
+    <p style="font-size: 16px; font-weight: 500; color: var(--color-text-primary); margin: 0 0 0.4rem;">3. Media queries</p>
+    <p style="font-size: 16px; line-height: 1.7; color: var(--color-text-secondary); margin: 0;">Media queries are the most powerful tool in RWD. They are CSS rules that apply only under specific conditions — like when the screen width is below 768px. This lets you completely change a layout depending on the device.</p>
+  </div>
+
+  <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-lg); padding: 1.25rem 1.5rem; margin: 0 0 2rem;">
+    <p style="font-size: 13px; font-weight: 500; color: var(--color-text-secondary); margin: 0 0 0.75rem; font-family: var(--font-sans); letter-spacing: 0.05em;">Example — media query in CSS</p>
+    <pre style="font-family: var(--font-mono); font-size: 14px; color: var(--color-text-primary); margin: 0; white-space: pre-wrap; line-height: 1.6;">/* Default: side-by-side layout */
+.container {
+  display: flex;
+  flex-direction: row;
+}
+
+/* On screens smaller than 768px: stack vertically */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+}</pre>
+  </div>
+
+  <h2 style="font-size: 1.4rem; font-weight: 500; color: var(--color-text-primary); margin: 2rem 0 1rem;">Mobile-first design</h2>
+
+  <p style="font-size: 17px; line-height: 1.8; color: var(--color-text-primary); margin: 0 0 1.5rem;">A widely recommended approach in RWD is <strong style="font-weight: 500;">mobile-first design</strong>. This means you start by designing for the smallest screen (mobile), then use media queries to progressively enhance the layout for larger screens.</p>
+
+  <p style="font-size: 17px; line-height: 1.8; color: var(--color-text-primary); margin: 0 0 1.5rem;">Why start with mobile? Because it forces you to focus on what truly matters. A mobile screen has limited space, so you prioritize essential content. Then, as you scale up to tablets and desktops, you add more features and visual complexity. This results in a leaner, faster, and more focused experience for all users.</p>
+
+  <p style="font-size: 17px; line-height: 1.8; color: var(--color-text-primary); margin: 0 0 1.5rem;">According to Statista, over 58% of global web traffic comes from mobile devices. If your website isn't responsive, you're potentially alienating more than half your audience before they even read a word.</p>
+
+  <h2 style="font-size: 1.4rem; font-weight: 500; color: var(--color-text-primary); margin: 2rem 0 1rem;">The viewport meta tag</h2>
+
+  <p style="font-size: 17px; line-height: 1.8; color: var(--color-text-primary); margin: 0 0 1.5rem;">One small but critical piece of responsive design is the <strong style="font-weight: 500;">viewport meta tag</strong>. Without it, mobile browsers will try to render your page at desktop width and then shrink it down — making everything tiny and unreadable.</p>
+
+  <p style="font-size: 17px; line-height: 1.8; color: var(--color-text-primary); margin: 0 0 1rem;">You add it inside the <code style="font-family: var(--font-mono); font-size: 14px; background: var(--color-background-secondary); padding: 2px 5px; border-radius: 4px;">&lt;head&gt;</code> of your HTML file:</p>
+
+  <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-lg); padding: 1.25rem 1.5rem; margin: 0 0 2rem;">
+    <pre style="font-family: var(--font-mono); font-size: 14px; color: var(--color-text-primary); margin: 0; white-space: pre-wrap;">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</pre>
+  </div>
+
+  <p style="font-size: 17px; line-height: 1.8; color: var(--color-text-primary); margin: 0 0 1.5rem;">This tells the browser to match the screen's width and set the zoom level to 1. It's the first step to making any website responsive.</p>
+
+  <h2 style="font-size: 1.4rem; font-weight: 500; color: var(--color-text-primary); margin: 2rem 0 1rem;">Why does it matter?</h2>
+
+  <p style="font-size: 17px; line-height: 1.8; color: var(--color-text-primary); margin: 0 0 1.5rem;">Responsive design is no longer optional — it's a standard expectation. Here's why it matters beyond just aesthetics:</p>
+
+  <ul style="font-size: 17px; line-height: 2; color: var(--color-text-primary); margin: 0 0 1.5rem; padding-left: 1.5rem;">
+    <li><strong style="font-weight: 500;">Better user experience:</strong> Users stay longer on sites that are easy to navigate on their device.</li>
+    <li><strong style="font-weight: 500;">SEO benefits:</strong> Google prioritizes mobile-friendly websites in search rankings.</li>
+    <li><strong style="font-weight: 500;">Lower maintenance cost:</strong> One codebase instead of separate desktop and mobile sites.</li>
+    <li><strong style="font-weight: 500;">Future-proofing:</strong> As new devices emerge (smart TVs, foldable phones), a responsive site adapts without a rebuild.</li>
+  </ul>
+
+  <h2 style="font-size: 1.4rem; font-weight: 500; color: var(--color-text-primary); margin: 2rem 0 1rem;">Final thoughts</h2>
+
+  <p style="font-size: 17px; line-height: 1.8; color: var(--color-text-primary); margin: 0 0 1.5rem;">Responsive Web Design is one of the most important skills a web developer can learn. It's not just about making things look pretty on a phone — it's about respecting your users and making sure everyone, regardless of their device, gets a great experience.</p>
+
+  <p style="font-size: 17px; line-height: 1.8; color: var(--color-text-primary); margin: 0 0 2rem;">As you begin building your own websites, always ask yourself: how does this look on a small screen? Start mobile-first, use fluid grids, flexible images, and media queries — and you'll be well on your way to building websites that truly work everywhere.</p>
+
+  <hr style="border: none; border-top: 0.5px solid var(--color-border-tertiary); margin-bottom: 1.5rem;">
+
+  <p style="font-size: 14px; color: var(--color-text-secondary); font-family: var(--font-sans);">Tags to add on Medium: <em>Web Design, Responsive Design, HTML, CSS, Web Development</em></p>
+
+</div>
